@@ -2,13 +2,13 @@
 
 MSc Applied Informatics · Harokopio University of Athens · 2026–27
 
-> **Team:** _[team name]_
-> **Members:** _[name (@github-username)]_, _[name (@github-username)]_ (a third member only in teams of 3)
-> **Theme:** _[e.g. Campus room booking]_
+> **Team:** team-energy3
+> **Members:** Athanasia Tolidou (@ap25011), Ioannis Panagiotis Kefalakis (@j-kef)
+> **Theme:** Building energy-use tracker
 
 ## What this application does
 
-_[Two or three sentences, written in week 2 and updated as the project grows. Who uses it? What problem does it solve?]_
+This app helps campus staff track monthly electricity usage for each building. It calculates electricity costs and helps staff identify buildings with high energy usage. 
 
 ## How to run it
 
