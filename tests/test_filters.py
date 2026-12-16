@@ -10,4 +10,6 @@ def test_readings_for_missing_building():
 
 def test_readings_for_empty_list():
     assert readings_for([], "B") == []
-    
+
+def test_readings_for_lowercase_building():
+    assert readings_for(SAMPLE, "b") == []  
