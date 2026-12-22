@@ -1,0 +1,3 @@
+def load_records(path):
+    """Returns the records from a CSV file at path."""
+    ...
